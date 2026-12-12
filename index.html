@@ -4,11 +4,11 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="theme-color" content="#ffffff" />
-  <title>XX8 | ABC VIP - Chuyển điểm</title>
+  <title>E39 - Chuyển điểm</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <meta name="xx8-build" content="XX8-SUCCESS-POPUP-20261105" />
+  <meta name="E39-build" content="E39-SUCCESS-POPUP-20261105" />
 
   <style>
 :root {
@@ -902,7 +902,7 @@ body.transfer-success-open .result-ball {
       sourceAccount.value = savedSourceAccount;
     }
   } catch (error) {
-    console.warn('[XX8] Không thể khôi phục tài khoản nguồn:', error);
+    console.warn('[E39] Không thể khôi phục tài khoản nguồn:', error);
   }
 
   // Tự động lưu mỗi khi người dùng nhập hoặc chỉnh sửa.
@@ -913,7 +913,7 @@ body.transfer-success-open .result-ball {
         sourceAccount.value
       );
     } catch (error) {
-      console.warn('[XX8] Không thể lưu tài khoản nguồn:', error);
+      console.warn('[E39] Không thể lưu tài khoản nguồn:', error);
     }
   });
 
@@ -925,7 +925,7 @@ body.transfer-success-open .result-ball {
         sourceAccount.value
       );
     } catch (error) {
-      console.warn('[XX8] Không thể lưu tài khoản nguồn:', error);
+      console.warn('[E39] Không thể lưu tài khoản nguồn:', error);
     }
   });
 
@@ -970,7 +970,7 @@ body.transfer-success-open .result-ball {
   refreshDemoBalance();
 
   // 6 sao mặc định; lựa chọn lưu trong trình duyệt nếu storage cho phép.
-  const STORAGE_KEY = 'xx8_test_success';
+  const STORAGE_KEY = 'E39_test_success';
   let testModeSuccess = false;
 
   try {
@@ -1208,17 +1208,17 @@ body.transfer-success-open .result-ball {
     }
   });
 
-  window.__XX8_BUILD__ = 'XX8-SUCCESS-POPUP-20261105';
+  window.__E39_BUILD__ = 'E39-SUCCESS-POPUP-20261105';
 
-  window.__XX8_DIAGNOSTICS__ = () => ({
-    html: document.querySelector('meta[name="xx8-build"]')?.content,
-    js: window.__XX8_BUILD__,
+  window.__E39_DIAGNOSTICS__ = () => ({
+    html: document.querySelector('meta[name="E39-build"]')?.content,
+    js: window.__E39_BUILD__,
     stars: testModeSuccess ? 5 : 6,
     click: getComputedStyle(resultBall).pointerEvents,
     active: !resultBall.hidden
   });
 
-  console.info('[XX8] SINGLE HTML build active:', window.__XX8_BUILD__);
+  console.info('[E39] SINGLE HTML build active:', window.__E39_BUILD__);
 })();
   </script>
 </body>
